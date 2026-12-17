@@ -3,7 +3,7 @@
 Team Members: Simon Do, Gregory Jacobs, Tim Peters, Jonah Richards
 <br/>Date: 12/17/2026
 
-<br/>Class: Principles of Programming Languages (FS2026 CS_4450)
+Class: Principles of Programming Languages (FS2026 CS_4450)
 <br/>Instructor: Prof. Ekincan Ufuktepe (Ekin)
 <br/>Project: Parser for Python Programming Language
 
